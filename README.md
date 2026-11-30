@@ -111,7 +111,7 @@
 | [ScrapeGraph](https://github.com/ScrapeGraphAI) | Web scraping python api that uses LLM and direct graph logic to create scraping pipelines |
 | [Linkerd](https://github.com/linkerd), <br/> [HashiCorp](https://github.com/hashicorp), <br/> [NGINX](https://github.com/nginxinc)  | Service Mesh & More |
 | [Portkey](https://github.com/Portkey-AI) | Portkey - Observability, AI Gateway |
-| [Gripe](https://github.com/griptape-ai) | Gripetape - Python framework for LLM workflows, tools, memory, and data |
+| [Gripe](https://github.com/griptape-ai), </br> [GripeIntsall](https://raw.githubusercontent.com/anchore/grype/main/install.sh) | Gripetape - Python framework for LLM workflows, tools, memory, and data |
 
 ---
 # 🔧 Working Prototypes - Follow, Reimagine & Rebuild / Reuse
