@@ -158,6 +158,7 @@
 | [AML-FCrime-AI](https://github.com/ashishachopra/Gunner-AML-FCrime-AI) </br> [FCrime](https://github.com/ashishachopra/Awesome-Financial-Crime) | AML compliance - AI/ML Solution with OpenAI integration |
 | [Trade Surveillance-1](https://github.com/ashishachopra/DBX-Comtrade) </br> [Trade Surveillance-2](https://github.com/ashishachopra/AI-TradeSurveillance) </br> [Trade Surveillance-3](https://github.com/ashishachopra/TradeSurv) </br> [Trade Surveillance-Agents](https://github.com/ashishachopra/TSurveillance-Agents) </br> [Trade Surveillance-Plat](https://github.com/ashishachopra/TS-Sentineltrace)| Trade Surveillance Solutions |
 | [ISO Parser-Java](https://github.com/ashishachopra/Gunner-java-iso20022-parser) | JAVA - parser for ISO 20022 messages |
+| [Credit Risk Analytics](https://github.com/ashishachopra/CreditRiskAnalytics) | Everything around Credit Risk Analytics and More |
 | [ISO Parser-Python](https://github.com/ashishachopra/Gunner-parse-pyiso20022) | PYTHON PYISO20022 - parser for ISO 20022 messages |
 | [ISO Parser-Rust](https://github.com/ashishachopra/Gunner-parsing-mx20022-Rust) | RUST - parser for ISO 20022 messages |
 | [Anamoly Detection](https://github.com/ashishachopra/Anamoly-Detection-LLM-and-VLM) | Anomaly detection related books, papers, videos, and toolboxes |
